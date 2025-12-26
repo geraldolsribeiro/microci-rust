@@ -1,0 +1,9 @@
+[package]
+name = "microci"
+version = "0.1.0"
+edition = "2024"
+description = "Minimalist Continuous Integration Tool"
+license = "MIT"
+homepage = "https://microci.dev"
+
+[dependencies]
