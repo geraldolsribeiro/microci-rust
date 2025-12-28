@@ -1,9 +1,10 @@
 [package]
 name = "microci"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
-description = "Minimalist Continuous Integration Tool"
+description = "Porting of MicroCI tool - Minimalist Continuous Integration Tool"
 license = "MIT"
 homepage = "https://microci.dev"
 
 [dependencies]
+clap = { version = "4.5.53", features = ["derive"] }
